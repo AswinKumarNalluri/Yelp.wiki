@@ -5,15 +5,7 @@ Course: Software Engineering Concepts (CSE 6550)
 Team 1F25 -- Scholar Assistant Using Ai Agent
 # Introduction
 Docker is a platform that allows developers to package applications and their dependencies into portable containers. This ensures that software runs consistently across different environments --- whether on a personal computer, a cloud server, or a university lab machine. For this ChatBot project, Docker simplifies setup, reduces compatibility issues, and enables smooth deployment for all team members.
-# Prerequisites
-Before you begin, make sure you have the following software installed:
--   **Git --**
-Install from https://git-scm.com/
--   **Docker Desktop --**
-Download from https://www.docker.com/products/docker-desktop/
--   **Visual Studio Code --**
-Download from https://code.visualstudio.com/
--   **Python 3.8+ (optional for testing)**
+
 # Step-by-Step Setup Guide
 ## Step 1: Install Docker
 Visit Docker's official website and install Docker Desktop for your operating system. Ensure that Docker Engine is running after installation. For Windows, you may need to enable WSL 2 integration.
